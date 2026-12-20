@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AniVibe — Anime Streaming</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="nav">
+    <a class="brand" href="#" aria-label="AniVibe home">
+      <span class="brand-mark"><span></span></span>
+      <span>Ani<span>Vibe</span></span>
+    </a>
+    <div class="nav-links">
+      <a class="active" href="#">Home</a>
+      <a href="#trending">Browse</a>
+      <a href="#season">Seasons</a>
+      <a href="#schedule">Schedule</a>
+    </div>
+    <div class="nav-actions">
+      <button class="icon-btn search-toggle" aria-label="Search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+      </button>
+      <button class="icon-btn" aria-label="Notifications">
+        <svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9Z"></path><path d="M10 21h4"></path></svg>
+      </button>
+      <button class="avatar" aria-label="Profile">A</button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun"></div>
+        <div class="cloud cloud-one"></div>
+        <div class="cloud cloud-two"></div>
+        <div class="mountains"></div>
+        <div class="character">
+          <div class="hair-back"></div>
+          <div class="neck"></div>
+          <div class="face">
+            <div class="bang bang-one"></div>
+            <div class="bang bang-two"></div>
+            <div class="eye eye-left"></div>
+            <div class="eye eye-right"></div>
+            <div class="nose"></div>
+          </div>
+          <div class="ear ear-left"></div>
+          <div class="ear ear-right"></div>
+          <div class="coat"></div>
+          <div class="scarf"></div>
+        </div>
+      </div>
+      <div class="hero-content">
+        <span class="eyebrow"><b>NEW</b> EPISODE TODAY</span>
+        <h1>Beyond the<br><em>Crimson Sky</em></h1>
+        <p class="meta"><span>2026</span><i></i><span class="rating">PG-13</span><i></i><span>12 Episodes</span></p>
+        <p class="description">A young pilot discovers a forbidden world beyond the clouds and must choose between saving her kingdom or chasing the truth.</p>
+        <div class="hero-actions">
+          <button class="primary" id="watch-now">
+            <svg viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z"></path></svg>
+            Watch now
+          </button>
+          <button class="secondary" id="add-list">
+            <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"></path></svg>
+            <span>Add to list</span>
+          </button>
+        </div>
+      </div>
+      <div class="hero-pagination">
+        <button class="dot active" aria-label="Slide 1"></button>
+        <button class="dot" aria-label="Slide 2"></button>
+        <button class="dot" aria-label="Slide 3"></button>
+      </div>
+    </section>
+
+    <section class="content-section" id="trending">
+      <div class="section-heading">
+        <div>
+          <span class="kicker">WHAT'S HOT</span>
+          <h2>Trending now</h2>
+        </div>
+        <a href="#">View all <span>→</span></a>
+      </div>
+      <div class="card-grid" id="trending-grid"></div>
+    </section>
+
+    <section class="content-section compact" id="season">
+      <div class="section-heading">
+        <div>
+          <span class="kicker">LATEST RELEASES</span>
+          <h2>New this season</h2>
+        </div>
+        <div class="arrows">
+          <button aria-label="Previous">‹</button>
+          <button aria-label="Next">›</button>
+        </div>
+      </div>
+      <div class="card-grid season-grid" id="season-grid"></div>
+    </section>
+  </main>
+
+  <div class="search-panel" aria-hidden="true">
+    <div class="search-box">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+      <input type="search" placeholder="Search anime, genres, studios..." aria-label="Search anime">
+      <button class="search-close" aria-label="Close search">ESC</button>
+    </div>
+  </div>
+
+  <div class="toast" role="status" aria-live="polite">Added to your list</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
